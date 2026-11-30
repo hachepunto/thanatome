@@ -6,10 +6,10 @@ Donor death signatures for post-mortem control tissue.
 
 ## Installation
 
+`thanatome` is distributed from GitHub; it is not part of Bioconductor. `BiocManager` resolves its Bioconductor dependencies.
+
 ```r
 if (!requireNamespace("BiocManager", quietly = TRUE)) install.packages("BiocManager")
-BiocManager::install("thanatome")
-## development version
 BiocManager::install("hachepunto/thanatome")
 ```
 
